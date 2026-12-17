@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I am Anjali Gurung.
 
-<!--
-**Anjali5-ui/Anjali5-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an engineering student interested in Software Development and Artificial Intelligence. I enjoy learning new technologies, solving problems, and building projects to improve my practical programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring programming, web development, and AI/ML while continuously working on improving my technical skills.
+
+### 💻 Technologies & Tools
+- **Languages:** Python, JavaScript
+- **Tools:** Git, GitHub, VS Code
+- **Currently Learning:** Software Development, Web Development, AI & Machine Learning
+
+### 🚀 Projects
+- **JavaScript Bank Account Simulator** – A simple banking simulation built using JavaScript.
+- **Student Report Card Generator** – A Python project for generating and analyzing student results.
+- **Wi-Fi CSI Human Activity Recognition** – A team-based engineering project exploring contactless human activity recognition using Wi-Fi signals and deep learning.
+
+### 🌱 Currently Working On
+- Improving my programming and problem-solving skills.
+- Building practical software development projects.
+- Exploring Artificial Intelligence and Machine Learning.
+
+### 📫 Connect With Me
+- LinkedIn: [Your LinkedIn Profile URL]
+- GitHub: [Your GitHub Profile URL]
