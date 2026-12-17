@@ -7,9 +7,9 @@ I'm an engineering student interested in Software Development and Artificial Int
 Currently exploring programming, web development, and AI/ML while continuously working on improving my technical skills.
 
 ### 💻 Technologies & Tools
-- **Languages:** Python, JavaScript
-- **Tools:** Git, GitHub, VS Code
-- **Currently Learning:** Software Development, Web Development, AI & Machine Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,git,github,vscode" />
+</p>
 
 ### 🚀 Projects
 - **JavaScript Bank Account Simulator** – A simple banking simulation built using JavaScript.
