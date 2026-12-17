@@ -12,8 +12,7 @@ Currently exploring programming, web development, and AI/ML while continuously w
 </p>
 
 ### 🚀 Projects
-- **JavaScript Bank Account Simulator** – A simple banking simulation built using JavaScript.
-- **Student Report Card Generator** – A Python project for generating and analyzing student results.
+-
 - **Wi-Fi CSI Human Activity Recognition** – A team-based engineering project exploring contactless human activity recognition using Wi-Fi signals and deep learning.
 
 ### 🌱 Currently Working On
@@ -22,5 +21,5 @@ Currently exploring programming, web development, and AI/ML while continuously w
 - Exploring Artificial Intelligence and Machine Learning.
 
 ### 📫 Connect With Me
-- LinkedIn: [Your LinkedIn Profile URL]
+- LinkedIn: (https://www.linkedin.com/in/anjali-gurung-543917393/)]
 - GitHub: [Your GitHub Profile URL]
