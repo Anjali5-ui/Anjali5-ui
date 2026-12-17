@@ -21,5 +21,5 @@ Currently exploring programming, web development, and AI/ML while continuously w
 - Exploring Artificial Intelligence and Machine Learning.
 
 ### 📫 Connect With Me
-- LinkedIn: (https://www.linkedin.com/in/anjali-gurung-543917393/)]
-- GitHub: [Your GitHub Profile URL]
+- LinkedIn: (https://www.linkedin.com/in/anjali-gurung-543917393/)
+- GitHub: https://github.com/Anjali5-ui
