@@ -12,7 +12,6 @@ Currently exploring programming, web development, and AI/ML while continuously w
 </p>
 
 ### 🚀 Projects
--
 - **Wi-Fi CSI Human Activity Recognition** – A team-based engineering project exploring contactless human activity recognition using Wi-Fi signals and deep learning.
 
 ### 🌱 Currently Working On
@@ -21,5 +20,5 @@ Currently exploring programming, web development, and AI/ML while continuously w
 - Exploring Artificial Intelligence and Machine Learning.
 
 ### 📫 Connect With Me
-- LinkedIn: (https://www.linkedin.com/in/anjali-gurung-543917393/)
+- LinkedIn: https://www.linkedin.com/in/anjali-gurung-543917393/
 - GitHub: https://github.com/Anjali5-ui
