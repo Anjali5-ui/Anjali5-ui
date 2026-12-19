@@ -1,6 +1,6 @@
 # Hi, I am Anjali Gurung.
 
-### Electronics & Communication Engineering Student | Aspiring Software Developer
+### Electronics, Communication & Information Engineering Student | Aspiring Software Developer
 
 I'm an engineering student interested in Software Development and Artificial Intelligence. I enjoy learning new technologies, solving problems, and building projects to improve my practical programming skills.
 
@@ -41,5 +41,15 @@ An assistive wheelchair prototype designed to support movement through voice com
 - Exploring Artificial Intelligence and Machine Learning.
 
 ### 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/anjali-gurung-543917393/
-- GitHub: https://github.com/Anjali5-ui
+
+## Connect with Me
+
+<p align="left">
+  <a href="(https://www.linkedin.com/in/anjali-gurung-543917393/)" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ayoangg@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Gmail"/>
+  </a>
+</p>
+
