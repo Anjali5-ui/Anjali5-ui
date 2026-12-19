@@ -6,10 +6,24 @@ I'm an engineering student interested in Software Development and Artificial Int
 
 Currently exploring programming, web development, and AI/ML while continuously working on improving my technical skills.
 
-### 💻 Technologies & Tools
+
+## 🛠️ Technical Skills
+
+### Programming Languages & Web Technologies
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" />
 </p>
+
+### Frameworks & Development Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,vscode" />
+</p>
+
+### Developer Tools & Version Control
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
+
 
 ### 🚀 Projects
 
