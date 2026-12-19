@@ -12,7 +12,28 @@ Currently exploring programming, web development, and AI/ML while continuously w
 </p>
 
 ### 🚀 Projects
-- **Wi-Fi CSI Human Activity Recognition** – A team-based engineering project exploring contactless human activity recognition using Wi-Fi signals and deep learning.
+
+## Projects
+
+### 1. Wi-Fi CSI-Based Human Activity Recognition
+**Status:** In Progress
+
+A research-oriented group project that uses Wi-Fi Channel State Information (CSI) and deep learning to recognize human activities without cameras.
+
+- **Technologies:** Python, ESP32-S3, CNN-LSTM
+- **Activities:** Walking, Sitting, Standing and Lying Down
+- **My Contribution:** Hardware integration, CSI data collection and system development.
+- Repository: Private group repository (public release planned after project completion).
+
+### 2. Voice Assistive Wheelchair System
+**Status:** Completed
+
+An assistive wheelchair prototype designed to support movement through voice commands and a mobile application.
+
+- **Technologies:** ESP32, Embedded C/C++, Flutter, Bluetooth
+- **Hardware:** L298N motor driver, DC motors, HC-SR04 ultrasonic sensor and buzzer.
+- **Features:** Forward, backward, left, right and stop controls, with obstacle detection.
+- **My Contribution:** ESP32 programming and hardware integration.
 
 ### 🌱 Currently Working On
 - Improving my programming and problem-solving skills.
